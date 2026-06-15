@@ -1,0 +1,6 @@
+{
+  "name": "Stonemachia Arena",
+  "description": "An immersive tactical Soulslike parry and strike action game situated in a vast volcanic field of abandoned basalt ruins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
